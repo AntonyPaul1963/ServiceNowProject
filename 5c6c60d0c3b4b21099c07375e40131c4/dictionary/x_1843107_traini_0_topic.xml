@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="4bbf2cd4c3b4b21099c07375e40131b0" label="Topic" max_length="40" name="x_1843107_traini_0_topic" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Unit" max_length="32" name="unit" reference="cmdb_model_unit" type="reference"/>
+        <element label="Topic Body" max_length="40" name="topic_body" type="string"/>
+        <index name="index">
+            <element name="unit"/>
+        </index>
+    </element>
+</database>
